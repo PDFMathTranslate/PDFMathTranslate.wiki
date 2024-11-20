@@ -14,6 +14,7 @@ As the program uses artificial intelligence to recognize and extract documents, 
 - **Q / 问题**:  
 I encountered the following interrupt error while downloading the model. What should I do?  
 我在下载模型的时候遇到了如下的中断错误，请问怎么办？
+
 ![image](https://github.com/user-attachments/assets/3c4eed44-3d9b-4e2f-a224-a58edca718c2)
 
 - **A / 回答**:  
