@@ -1,6 +1,11 @@
 Welcome to the PDFMathTranslate wiki!  
 欢迎访问 PDFMathTranslate 维基百科！
 
+# Language Codes / 语言代码
+If you're looking for language codes for individual translation services, you can [refer here](https://github.com/Byaidu/PDFMathTranslate/wiki/Language-Codes----%E8%AF%AD%E8%A8%80%E4%BB%A3%E7%A0%81). Please note, however, that these tables are organized by AI and may not be accurate, so please check the source page if you encounter problems.  
+如果你在寻找各个翻译服务的语言代码，可以[参考这里](https://github.com/Byaidu/PDFMathTranslate/wiki/Language-Codes----%E8%AF%AD%E8%A8%80%E4%BB%A3%E7%A0%81)。但请注意，这些表格由 AI 整理、可能并不准确，如果遇到问题请到源网页确认。
+
+# FAQ / 常见问题
 If you are looking for solutions to the following issues, please see [Frequently Asked Questions](https://github.com/Byaidu/PDFMathTranslate/wiki/FAQ---%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98).  
 如果您正在寻找以下问题的解决方案，请查看 [常见问题解答](https://github.com/Byaidu/PDFMathTranslate/wiki/FAQ---%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)：
 
