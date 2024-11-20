@@ -11,6 +11,20 @@ Since the program uses artificial intelligence to recognize and extract document
 **GPU 不是必需的。** 不过，如果您有 GPU，程序将自动使用它以获得更高的性能。
 
 
+## The following files do not exist: example. pdf / 以下文件不存在: 例子.pdf
+- **Issue / 问题**:  
+When executing the program, users would have the following outputs: `The following files do not exist: example. pdf` if the document was not found.  
+当执行程序时，如果找不到文档，用户将会看到以下输出：`The following files do not exist: example. pdf`。
+
+- **Solution / 解决方案**:
+  - Open the command line in the directory where the file is located, or  
+在文件所在目录下打开命令行，或者  
+  - Enter the full path of the file directly after pdf2zh, or  
+直接在 pdf2zh 后面输入文件完整路径，或者  
+  - Use the interactive mode `pdf2zh -i` to drag and drop files directly  
+使用交互模式 `pdf2zh -i` 直接拖拽文件。
+
+
 ## SSL Error and Other Network Issues / SSL 错误和其他网络问题
 - **Issue / 问题**:  
 When downloading hugging face models, users in China may get `ValueError: check_hostname requires server_hostname`. For example, in [issue #55](https://github.com/Byaidu/PDFMathTranslate/issues/55), [#70](https://github.com/Byaidu/PDFMathTranslate/issues/70).  
