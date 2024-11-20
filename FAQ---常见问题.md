@@ -54,6 +54,9 @@ When downloading hugging face models, users in China may get `ValueError: check_
   - [Update Certificates / 更新证书](https://stackoverflow.com/questions/51925384/unable-to-get-local-issuer-certificate-when-using-requests), as suggested in [issue #55](https://github.com/Byaidu/PDFMathTranslate/issues/55).
 
 ## Localhost is not accessible / Localhost 无法访问
+同下
+
+## Error launching GUI using 0.0.0.0 / 启动 GUI 出现错误
 - **Issue / 问题**:  
 Using proxy software in global mode may prevent Gradio from starting properly. For example, in [issue #77](https://github.com/Byaidu/PDFMathTranslate/issues/77).  
 使用代理软件的全局模式可能导致 Gradio 无法正常启动，例如 [issue #77](https://github.com/Byaidu/PDFMathTranslate/issues/77)。
