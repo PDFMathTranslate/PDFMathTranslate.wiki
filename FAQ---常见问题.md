@@ -59,6 +59,6 @@ Using proxy software in global mode may prevent Gradio from starting properly. F
 使用代理软件的全局模式可能导致 Gradio 无法正常启动，例如 [issue #77](https://github.com/Byaidu/PDFMathTranslate/issues/77)。
 
 - **Solution / 解决方案**:
-  - Use rule mode / 使用规则模式
+Use rule mode / 使用规则模式
 
 ![image](https://github.com/user-attachments/assets/b1f2b16a-eb6a-4c03-995c-332ef1d82c96)
