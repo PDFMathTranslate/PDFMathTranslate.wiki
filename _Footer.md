@@ -1,1 +1,0 @@
-See [Frequently Asked Questions](https://github.com/Byaidu/PDFMathTranslate/wiki/Frequently-Asked-Questions)
