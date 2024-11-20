@@ -10,6 +10,16 @@ As the program uses artificial intelligence to recognize and extract documents, 
 **GPU is not required.** But if you have a GPU, the program will automatically use it for higher performance.  
 **GPU 不是必需的。** 不过，如果您有 GPU，程序将自动使用它以获得更高的性能。
 
+一些问题经常被问到，所以我们为遇到类似问题的用户提供了一个列表。
+
+## How to update to the latest version？/ 怎么更新到最新版本？
+- **Q / 问题**:  
+I want to use some of the features of the latest version, how do I update it?  
+我想用一些最新版本的功能，怎么更新呢？  
+
+- **A / 回答**:  
+`pip install -U pdf2zh`
+
 
 ## The following files do not exist: example. pdf / 以下文件不存在: 例子.pdf
 - **Issue / 问题**:  
