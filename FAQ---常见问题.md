@@ -60,4 +60,5 @@ Using proxy software in global mode may prevent Gradio from starting properly. F
 
 - **Solution / 解决方案**:
   - Use rule mode / 使用规则模式
+
 ![image](https://github.com/user-attachments/assets/b1f2b16a-eb6a-4c03-995c-332ef1d82c96)
