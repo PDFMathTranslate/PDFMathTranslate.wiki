@@ -29,10 +29,10 @@ I want to use some of the features of the latest version, how do I update it?
 `pip install -U pdf2zh`
 
 
-## The following files do not exist: example. pdf / 以下文件不存在: 例子.pdf
+## The following files do not exist: example.pdf / 以下文件不存在: example.pdf
 - **Issue / 问题**:  
-When executing the program, users would have the following outputs: `The following files do not exist: example. pdf` if the document was not found.  
-当执行程序时，如果找不到文档，用户将会看到以下输出：`The following files do not exist: example. pdf`。
+When executing the program, users would have the following outputs: `The following files do not exist: example.pdf` if the document was not found.  
+当执行程序时，如果找不到文档，用户将会看到以下输出：`The following files do not exist: example.pdf`。
 
 - **Solution / 解决方案**:
   - Open the command line in the directory where the file is located, or  
@@ -46,8 +46,17 @@ When executing the program, users would have the following outputs: `The followi
 ## SSL Error and Other Network Issues / SSL 错误和其他网络问题
 - **Issue / 问题**:  
 When downloading hugging face models, users in China may get `ValueError: check_hostname requires server_hostname`. For example, in [issue #55](https://github.com/Byaidu/PDFMathTranslate/issues/55), [#70](https://github.com/Byaidu/PDFMathTranslate/issues/70).  
-在中国下载 Hugging Face 模型时，用户可能会遇到 `ValueError: check_hostname requires server_hostname`，例如 [issue #55](https://github.com/Byaidu/PDFMathTranslate/issues/55), [#70](https://github.com/Byaidu/PDFMathTranslate/issues/70) 。
+在中国下载 Hugging Face 模型时，用户可能会遇到 `ValueError: check_hostname requires server_hostname`，例如 [issue #55](https://github.com/Byaidu/PDFMathTranslate/issues/55), [#70](https://github.com/Byaidu/PDFMathTranslate/issues/70)。
 
 - **Solution / 解决方案**:
   - [Use Docker instead / 使用 Docker 替代](https://github.com/Byaidu/PDFMathTranslate#docker).
   - [Update Certificates / 更新证书](https://stackoverflow.com/questions/51925384/unable-to-get-local-issuer-certificate-when-using-requests), as suggested in [issue #55](https://github.com/Byaidu/PDFMathTranslate/issues/55).
+
+## Localhost is not accessible / Localhost 无法访问
+- **Issue / 问题**:  
+Using proxy software in global mode may prevent Gradio from starting properly. For example, in [issue #77](https://github.com/Byaidu/PDFMathTranslate/issues/77).  
+使用代理软件的全局模式可能导致 Gradio 无法正常启动，例如 [issue #77](https://github.com/Byaidu/PDFMathTranslate/issues/77)。
+
+- **Solution / 解决方案**:
+  - Use rule mode / 使用规则模式
+![image](https://github.com/user-attachments/assets/b1f2b16a-eb6a-4c03-995c-332ef1d82c96)
