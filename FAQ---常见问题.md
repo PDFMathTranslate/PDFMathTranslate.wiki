@@ -10,7 +10,15 @@ As the program uses artificial intelligence to recognize and extract documents, 
 **GPU is not required.** But if you have a GPU, the program will automatically use it for higher performance.  
 **GPU 不是必需的。** 不过，如果您有 GPU，程序将自动使用它以获得更高的性能。
 
-一些问题经常被问到，所以我们为遇到类似问题的用户提供了一个列表。
+## Downloading interrupted？ / 模型下载中断？
+- **Q / 问题**:  
+I encountered the following interrupt error while downloading the model. What should I do?  
+我在下载模型的时候遇到了如下的中断错误，请问怎么办？
+![image](https://github.com/user-attachments/assets/3c4eed44-3d9b-4e2f-a224-a58edca718c2)
+
+- **A / 回答**:  
+The network is receiving interference, please use a stable network link or try to bypass network intervention.  
+网络收到干扰，请使用稳定的网络链接或尝试绕过网络干预。
 
 ## How to update to the latest version？/ 怎么更新到最新版本？
 - **Q / 问题**:  
