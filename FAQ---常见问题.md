@@ -15,7 +15,7 @@ As the program uses artificial intelligence to recognize and extract documents, 
 I encountered the following interrupt error while downloading the model. What should I do?  
 我在下载模型的时候遇到了如下的中断错误，请问怎么办？
 
-![image](https://github.com/user-attachments/assets/3c4eed44-3d9b-4e2f-a224-a58edca718c2)
+  ![image](https://github.com/user-attachments/assets/3c4eed44-3d9b-4e2f-a224-a58edca718c2)
 
 - **A / 回答**:  
 The network is receiving interference, please use a stable network link or try to bypass network intervention.  
@@ -64,4 +64,4 @@ Using proxy software in global mode may prevent Gradio from starting properly. F
 - **Solution / 解决方案**:  
 Use rule mode / 使用规则模式
 
-![image](https://github.com/user-attachments/assets/b1f2b16a-eb6a-4c03-995c-332ef1d82c96)
+  ![image](https://github.com/user-attachments/assets/b1f2b16a-eb6a-4c03-995c-332ef1d82c96)
