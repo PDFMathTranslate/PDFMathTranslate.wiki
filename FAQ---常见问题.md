@@ -1,7 +1,7 @@
 Some questions are frequently asked, so we have provided a list for users who encounter similar issues.  
 一些问题经常被问到，所以我们为遇到类似问题的用户提供了一个列表。
 
-## Is GPU required? / GPU 是必需的吗？
+## Is a GPU required? / GPU 是必需的吗？
 - **Q / 问题**:  
 As the program uses artificial intelligence to recognize and extract documents, is GPU required?  
 由于程序使用人工智能来识别和提取文件，是否需要 GPU？
