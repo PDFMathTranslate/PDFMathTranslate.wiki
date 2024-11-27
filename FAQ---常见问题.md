@@ -46,8 +46,8 @@ When executing the program, users would have the following outputs: `The followi
 
 ## SSL Error and Other Network Issues / SSL 错误和其他网络问题
 - **Issue / 问题**:  
-When downloading hugging face models, users in China may get `ValueError: check_hostname requires server_hostname`. For example, in [issue #55](https://github.com/Byaidu/PDFMathTranslate/issues/55), [#70](https://github.com/Byaidu/PDFMathTranslate/issues/70).  
-在中国下载 Hugging Face 模型时，用户可能会遇到 `ValueError: check_hostname requires server_hostname`，例如 [issue #55](https://github.com/Byaidu/PDFMathTranslate/issues/55), [#70](https://github.com/Byaidu/PDFMathTranslate/issues/70)。
+When downloading hugging face models, users in China may get network error. For example, in [issue #55](https://github.com/Byaidu/PDFMathTranslate/issues/55), [#70](https://github.com/Byaidu/PDFMathTranslate/issues/70).  
+在中国下载 Hugging Face 模型时，用户可能会遇到网络错误，例如 [issue #55](https://github.com/Byaidu/PDFMathTranslate/issues/55), [#70](https://github.com/Byaidu/PDFMathTranslate/issues/70)。
 
 - **Solution / 解决方案**:
   - [Bypass GFW / 科学上网](https://github.com/clash-verge-rev/clash-verge-rev).
