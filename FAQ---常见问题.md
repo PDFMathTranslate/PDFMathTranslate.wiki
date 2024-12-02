@@ -51,6 +51,7 @@ When downloading hugging face models, users in China may get network error. For 
 
 - **Solution / 解决方案**:
   - [Bypass GFW / 科学上网](https://github.com/clash-verge-rev/clash-verge-rev).
+  - [Use Portable version / 使用便携式版本](https://github.com/Byaidu/PDFMathTranslate?tab=readme-ov-file#method-iii-portable).
   - [Use Docker instead / 使用 Docker 替代](https://github.com/Byaidu/PDFMathTranslate#docker).
   - [Update Certificates / 更新证书](https://stackoverflow.com/questions/51925384/unable-to-get-local-issuer-certificate-when-using-requests), as suggested in [issue #55](https://github.com/Byaidu/PDFMathTranslate/issues/55).
 
