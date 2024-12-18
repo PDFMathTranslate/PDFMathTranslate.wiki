@@ -64,7 +64,7 @@ In this project, all code must follow black style and pep8 specifications and pa
 - Any functional changes need to be updated in the README.MD document with corresponding explanations, as well as recent updates to the project. / 任何功能性变更均需要在 README.MD 文档中更新相应说明，以及近期更新项目。
 - Any document content should be available in both English and Chinese (Japanese and other languages are optional). / 任何文档内容应当同时具备英文和中文两种语言（日语和其他语言可选）
 - Mixed Chinese and English should comply with the [typographical conventions](https://github.com/sparanoid/chinese-copywriting-guidelines). / 中英文混排应当遵守 [排版规范](https://github.com/sparanoid/chinese-copywriting-guidelines)
-- *However, if you are not able to compile a bi/multi-lingual document, please contact any of the major contributors for help. / 然而，如果您无法编译双语或多语种文档，请联系任何主要贡献者寻求帮助。  
+- *However, if you are not able to compile a bi/multi-lingual document, please contact any of [the active contributors](https://github.com/Byaidu/PDFMathTranslate#contributors) for help. / 然而，如果您无法编译双语或多语种文档，请联系任何 [活跃贡献者](https://github.com/Byaidu/PDFMathTranslate#contributors) 寻求帮助。  
 
 ## How to report an issue or request for a feature / 如何报告问题或请求功能
 
