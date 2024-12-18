@@ -74,6 +74,42 @@ Also, it is important to note that variable names, method names, and class names
 - Mixed Chinese and English should comply with the [typographical conventions](https://github.com/sparanoid/chinese-copywriting-guidelines). / 中英文混排应当遵守 [排版规范](https://github.com/sparanoid/chinese-copywriting-guidelines)
 - *However, if you are not able to compile a bi/multi-lingual document, please contact any of [the active contributors](https://github.com/Byaidu/PDFMathTranslate#contributors) for help. / 然而，如果您无法编译双语或多语种文档，请联系任何 [活跃贡献者](https://github.com/Byaidu/PDFMathTranslate#contributors) 寻求帮助。  
 
+## Project structure / 项目结构
+Here is the translation in a markdown list format:
+
+- **cache.py**  
+  Cache translation
+
+- **translator.py**  
+  Provides multiple translation services
+
+- **doclayout.py**  
+  Provides onnx/torch models
+
+- **converter.py**  
+  - Parses the original page, splits it into different paragraphs, and parses formulas  
+  - Translates and caches paragraphs, calling translator and cache  
+  - Layouts the new page, inserting formulas into translated paragraphs  
+  - Returns the new instruction stream of the page
+
+- **high_level.py**  
+  - Parses the layout, calling doclayout  
+  - Parses the page collection, calling converter  
+  - Returns the new instruction stream of the page collection
+
+- **pdf2zh.py**  
+  - Parses command line  
+  - Inserts new fonts to support CJK rendering  
+  - Parses the document, calling high_level  
+  - Inserts the new instruction stream of the page collection  
+  - Arranges bilingual document pages
+
+- **gui.py**  
+  Provides a user interface, configurable recaptcha
+
+- **\*.py**  
+  Other files inherit from pdfminer to parse instruction streams, with minimal changes needed. The license is located in docs
+
 ## How to report an issue or request for a feature / 如何报告问题或请求功能
 
 Please refer to [Issue Templates](https://github.com/Byaidu/PDFMathTranslate/tree/main/.github/ISSUE_TEMPLATE).  
