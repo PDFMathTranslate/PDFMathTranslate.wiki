@@ -65,5 +65,5 @@ Although pull requests for the project allow discussions in Chinese and accept C
 
 ## How to report an issue or request for a feature / 如何报告问题或请求功能
 
-Please refer to [Issue Templates](https://github.com/Byaidu/PDFMathTranslate/tree/main/.github/ISSUE_TEMPLATE).
+Please refer to [Issue Templates](https://github.com/Byaidu/PDFMathTranslate/tree/main/.github/ISSUE_TEMPLATE).  
 请参阅 [议题模板](https://github.com/Byaidu/PDFMathTranslate/tree/main/.github/ISSUE_TEMPLATE)。
