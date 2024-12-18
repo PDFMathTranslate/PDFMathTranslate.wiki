@@ -57,6 +57,11 @@ feat: add hat wobble
 Although pull requests for the project allow discussions in Chinese and accept Chinese as an optional language for explanations, the titles of PRs and Git commit messages **must** be in English.  
 尽管项目的拉取请求允许使用中文讨论并接受中文为可选语言加以解释，但是 PR 的标题和 Git 提交信息 **必须** 使用英文。  
 
+## Writing Docs / 撰写文档
+- Any document content should be available in both English and Chinese (Japanese and other languages are optional). / 任何文档内容应当同时具备英文和中文两种语言（日语和其他语言可选）
+- Mixed Chinese and English should comply with the [typographical conventions](https://github.com/sparanoid/chinese-copywriting-guidelines). / 中英文混排应当遵守 [排版规范](https://github.com/sparanoid/chinese-copywriting-guidelines)
+- *However, if you are not able to compile a bi/multi-lingual document, please contact any of the major contributors for help. / 然而，如果您无法编译双语或多语种文档，请联系任何主要贡献者寻求帮助。  
+
 ## How to report an issue or request for a feature / 如何报告问题或请求功能
 
 Please refer to [Issue Templates](https://github.com/Byaidu/PDFMathTranslate/tree/main/.github/ISSUE_TEMPLATE).
