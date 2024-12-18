@@ -40,7 +40,7 @@ In this project, all code must follow black style and pep8 specifications and pa
 
 ## Git Message / Git 消息
 In this project, most active developers are using [*Semantic Commit Messages*](https://www.conventionalcommits.org/en/v1.0.0/), which are structured as `<type>(<scope>): <subject>`.  
-在这个项目中，大多数活跃的开发者正在使用 [*语义化的提交消息* (*Semantic Commit Messages*)](https://www.conventionalcommits.org/en/v1.0.0/)，结构如下 `<type>(<scope>): <subject>`。  
+在这个项目中，大多数活跃的开发者正在使用 [语义化的提交消息 (*Semantic Commit Messages*)](https://www.conventionalcommits.org/en/v1.0.0/)，结构如下 `<type>(<scope>): <subject>`。  
 
 For instance,  
 例如：  
@@ -58,6 +58,7 @@ Although pull requests for the project allow discussions in Chinese and accept C
 尽管项目的拉取请求允许使用中文讨论并接受中文为可选语言加以解释，但是 PR 的标题和 Git 提交信息 **必须** 使用英文。  
 
 ## Writing Docs / 撰写文档
+- Any functional changes need to be updated in the README.MD document with corresponding explanations, as well as recent updates to the project. / 任何功能性变更均需要在 README.MD 文档中更新相应说明，以及近期更新项目。
 - Any document content should be available in both English and Chinese (Japanese and other languages are optional). / 任何文档内容应当同时具备英文和中文两种语言（日语和其他语言可选）
 - Mixed Chinese and English should comply with the [typographical conventions](https://github.com/sparanoid/chinese-copywriting-guidelines). / 中英文混排应当遵守 [排版规范](https://github.com/sparanoid/chinese-copywriting-guidelines)
 - *However, if you are not able to compile a bi/multi-lingual document, please contact any of the major contributors for help. / 然而，如果您无法编译双语或多语种文档，请联系任何主要贡献者寻求帮助。  
