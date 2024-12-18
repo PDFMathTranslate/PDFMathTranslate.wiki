@@ -39,8 +39,8 @@ In this project, all code must follow black style and pep8 specifications and pa
 * [Flake8](https://flake8.pycqa.org/en/latest/) w/ E203,E261,E501,W503,E741 ignored  
 
 ## Git Message / Git 消息
-In this project, most active developers are using *Semantic Commit Messages*, which are structured as `<type>(<scope>): <subject>`.  
-在这个项目中，大多数活跃的开发者正在使用 *语义化的提交消息* (*Semantic Commit Messages*)，结构如下 `<type>(<scope>): <subject>`。  
+In this project, most active developers are using [*Semantic Commit Messages*](https://www.conventionalcommits.org/en/v1.0.0/), which are structured as `<type>(<scope>): <subject>`.  
+在这个项目中，大多数活跃的开发者正在使用 [*语义化的提交消息* (*Semantic Commit Messages*)](https://www.conventionalcommits.org/en/v1.0.0/)，结构如下 `<type>(<scope>): <subject>`。  
 
 For instance,  
 例如：  
@@ -54,7 +54,7 @@ feat: add hat wobble
 +-------> Type: chore, docs, feat, fix, refactor, style, or test.
 ```
 
-## How to report an issue / request for a feature /如何报告问题请求功能
+## How to report an issue or request for a feature / 如何报告问题或请求功能
 
 Please refer to [Issue Templates](https://github.com/Byaidu/PDFMathTranslate/tree/main/.github/ISSUE_TEMPLATE).
 请参阅 [议题模板](https://github.com/Byaidu/PDFMathTranslate/tree/main/.github/ISSUE_TEMPLATE)。
