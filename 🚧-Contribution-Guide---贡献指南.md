@@ -32,11 +32,8 @@ For example:
 >
 > **破坏性更改：** 无  
 
-## Code Style / 代码风格
-In this project, all code must follow black style and pep8 specifications and pass [automated continuous integration checkout](https://github.com/Byaidu/PDFMathTranslate/blob/550025134a08b18cf507839fa698404179698990/.github/workflows/python-build.yml#L27).    
-在本项目中，所有的代码必须遵循 black 风格和 flake8 规范，并通过 [自动化的持续集成检验](https://github.com/Byaidu/PDFMathTranslate/blob/550025134a08b18cf507839fa698404179698990/.github/workflows/python-build.yml#L27)。  
-* [Black Style](https://black.readthedocs.io/en/stable/the_black_code_style/current_style.html)  
-* [Flake8](https://flake8.pycqa.org/en/latest/) w/ E203,E261,E501,W503,E741 ignored  
+The title of the PR should comply with the Git message specification described in the next section.  
+PR 的标题应当符合下节所述的 Git 消息规范。
 
 ## Git Message / Git 消息
 In this project, most active developers are using [*Semantic Commit Messages*](https://www.conventionalcommits.org/en/v1.0.0/), which are structured as `<type>(<scope>): <subject>`.  
@@ -56,6 +53,12 @@ feat: add hat wobble
 
 Although pull requests for the project allow discussions in Chinese and accept Chinese as an optional language for explanations, the titles of PRs and Git commit messages **must** be in English.  
 尽管项目的拉取请求允许使用中文讨论并接受中文为可选语言加以解释，但是 PR 的标题和 Git 提交信息 **必须** 使用英文。  
+
+## Code Style / 代码风格
+In this project, all code must follow black style and pep8 specifications and pass [automated continuous integration checkout](https://github.com/Byaidu/PDFMathTranslate/blob/550025134a08b18cf507839fa698404179698990/.github/workflows/python-build.yml#L27).    
+在本项目中，所有的代码必须遵循 black 风格和 flake8 规范，并通过 [自动化的持续集成检验](https://github.com/Byaidu/PDFMathTranslate/blob/550025134a08b18cf507839fa698404179698990/.github/workflows/python-build.yml#L27)。  
+* [Black Style](https://black.readthedocs.io/en/stable/the_black_code_style/current_style.html)  
+* [Flake8](https://flake8.pycqa.org/en/latest/) w/ E203,E261,E501,W503,E741 ignored  
 
 ## Writing Docs / 撰写文档
 - Any functional changes need to be updated in the README.MD document with corresponding explanations, as well as recent updates to the project. / 任何功能性变更均需要在 README.MD 文档中更新相应说明，以及近期更新项目。
