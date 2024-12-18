@@ -54,6 +54,9 @@ feat: add hat wobble
 +-------> Type: chore, docs, feat, fix, refactor, style, or test.
 ```
 
+Although pull requests for the project allow discussions in Chinese and accept Chinese as an optional language for explanations, the titles of PRs and Git commit messages **must** be in English.  
+尽管项目的拉取请求允许使用中文讨论并接受中文为可选语言加以解释，但是 PR 的标题和 Git 提交信息 **必须** 使用英文。  
+
 ## How to report an issue or request for a feature / 如何报告问题或请求功能
 
 Please refer to [Issue Templates](https://github.com/Byaidu/PDFMathTranslate/tree/main/.github/ISSUE_TEMPLATE).
