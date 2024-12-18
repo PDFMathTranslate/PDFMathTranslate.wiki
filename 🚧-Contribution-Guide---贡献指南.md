@@ -25,16 +25,16 @@ For example:
 > **Breaking Change:** No  
 
 - **[中文版本]**
-> **描述：** 在这个 PR 中，我添加了一个功能，[允许用户翻译多个 PDF 文件。]  
+> **描述：** 在这个 PR 中，我添加了一个功能，以允许用户翻译多个 PDF 文件。  
 > **主要更改：**  
-> - Cli 现在接受参数 `--files`，其值为列表  
-> - Gui 现在允许您指定为 `string`  
+> - CLI 现在接受参数 `--files`，其值为列表  
+> - GUI 现在允许您指定为 `string`  
 >
 > **破坏性更改：** 无  
 
 ## Code Style / 代码风格
 In this project, all code must follow black style and pep8 specifications and pass [automated continuous integration checkout](https://github.com/Byaidu/PDFMathTranslate/blob/550025134a08b18cf507839fa698404179698990/.github/workflows/python-build.yml#L27).    
-在本项目中，所有的代码必须遵循 black 风格和 pep8 规范，并通过 [自动化的持续集成检验](https://github.com/Byaidu/PDFMathTranslate/blob/550025134a08b18cf507839fa698404179698990/.github/workflows/python-build.yml#L27)。  
+在本项目中，所有的代码必须遵循 black 风格和 flake8 规范，并通过 [自动化的持续集成检验](https://github.com/Byaidu/PDFMathTranslate/blob/550025134a08b18cf507839fa698404179698990/.github/workflows/python-build.yml#L27)。  
 * [Black Style](https://black.readthedocs.io/en/stable/the_black_code_style/current_style.html)  
 * [Flake8](https://flake8.pycqa.org/en/latest/) w/ E203,E261,E501,W503,E741 ignored  
 
