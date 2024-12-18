@@ -1,0 +1,60 @@
+🚧 This page is under construction 🚧   
+🚧 本页面正在建设中 🚧 
+  
+***
+
+Thank you to all contributors! We couldn't have reached the top of GitHub's trending list without your support.  
+感谢所有贡献者！没有你们的支持，我们不可能登上 GitHub 的热门榜首。  
+
+To enhance the quality of contributions, as suggested in [Issue #145](https://github.com/Byaidu/PDFMathTranslate/issues/145), we are drafting a contribution guide.  
+正如 [Issue #145](https://github.com/Byaidu/PDFMathTranslate/issues/145) 所建议的，为了提高项目协作质量，我们正在起草一份贡献指南。
+
+## Pull Request / 拉取请求
+A standard PR should provide a brief description of the functionality and label the main modification modules involved as well as the (potentially) disruptive changes.  
+一份标准的 PR 应当对功能进行简要说明，并标注主要涉及的修改模块以及（潜在的）破坏性变更。  
+
+For example:
+例如： 
+
+- **[In English]**
+> **Description:** In this PR, I add a feature that [allowing users translate multiple PDF files.  
+> **Changes:**  
+> - Cli now accepts parameter `--files` with a list as its value
+> - Gui now lets you specify as a `string`  
+>
+> **Breaking Change:** No  
+
+- **[中文版本]**
+> **描述：** 在这个 PR 中，我添加了一个功能，[允许用户翻译多个 PDF 文件。]  
+> **主要更改：**  
+> - Cli 现在接受参数 `--files`，其值为列表  
+> - Gui 现在允许您指定为 `string`  
+>
+> **破坏性更改：** 无  
+
+## Code Style / 代码风格
+In this project, all code must follow black style and pep8 specifications and pass [automated continuous integration checkout](https://github.com/Byaidu/PDFMathTranslate/blob/550025134a08b18cf507839fa698404179698990/.github/workflows/python-build.yml#L27).    
+在本项目中，所有的代码必须遵循 black 风格和 pep8 规范，并通过 [自动化的持续集成检验](https://github.com/Byaidu/PDFMathTranslate/blob/550025134a08b18cf507839fa698404179698990/.github/workflows/python-build.yml#L27)。  
+* [Black Style](https://black.readthedocs.io/en/stable/the_black_code_style/current_style.html)  
+* [Flake8](https://flake8.pycqa.org/en/latest/) w/ E203,E261,E501,W503,E741 ignored  
+
+## Git Message / Git 消息
+In this project, most active developers are using *Semantic Commit Messages*, which are structured as `<type>(<scope>): <subject>`.  
+在这个项目中，大多数活跃的开发者正在使用 *语义化的提交消息* (*Semantic Commit Messages*)，结构如下 `<type>(<scope>): <subject>`。  
+
+For instance,  
+例如：  
+ 
+```
+feat: add hat wobble
+^--^  ^------------^
+|     |
+|     +-> Summary in present tense.
+|
++-------> Type: chore, docs, feat, fix, refactor, style, or test.
+```
+
+## How to report an issue / request for a feature /如何报告问题请求功能
+
+Please refer to [Issue Templates](https://github.com/Byaidu/PDFMathTranslate/tree/main/.github/ISSUE_TEMPLATE).
+请参阅 [议题模板](https://github.com/Byaidu/PDFMathTranslate/tree/main/.github/ISSUE_TEMPLATE)。
