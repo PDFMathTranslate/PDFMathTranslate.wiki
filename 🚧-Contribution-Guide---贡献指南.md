@@ -52,16 +52,16 @@ feat: add hat wobble
 ```
 
 Although pull requests for the project allow discussions in Chinese and accept Chinese as an optional language for explanations, the titles of PRs and Git commit messages **must** be in English.  
-尽管项目的拉取请求允许使用中文讨论并接受中文为可选语言加以解释，但是 PR 的标题和 Git 提交信息 **必须** 使用英文。  
+尽管项目的拉取请求允许使用中文讨论并接受中文为可选语言加以解释，但是拉取请求的标题和 Git 提交信息 **必须** 使用英文。  
 
 ## Code Style / 代码风格
-In this project, all code must follow black style and pep8 specifications and pass [automated continuous integration checkout](https://github.com/Byaidu/PDFMathTranslate/blob/550025134a08b18cf507839fa698404179698990/.github/workflows/python-build.yml#L27).    
+In this project, all code must follow black style and pep8 specifications; and pass [automated continuous integration checkout](https://github.com/Byaidu/PDFMathTranslate/blob/550025134a08b18cf507839fa698404179698990/.github/workflows/python-build.yml#L27).    
 在本项目中，所有的代码必须遵循 black 风格和 flake8 规范，并通过 [自动化的持续集成检验](https://github.com/Byaidu/PDFMathTranslate/blob/550025134a08b18cf507839fa698404179698990/.github/workflows/python-build.yml#L27)。  
 * [Black Style](https://black.readthedocs.io/en/stable/the_black_code_style/current_style.html)  
 * [Flake8](https://flake8.pycqa.org/en/latest/) w/ E203,E261,E501,W503,E741 ignored  
 
-Also, it is important to note that variable names, method names, and type names in this project should follow the [PEP8 naming convention](https://peps.python.org/pep-0008/#function-and-variable-names), with main points listed as follows:  
-同时，需要特别指出的是，本项目的变量名称、方法名称和类型名称应当遵循 [PEP8 命名规范](https://peps.python.org/pep-0008/#function-and-variable-names)。我们在这里列出要点如下：  
+Also, it is important to note that variable names, method names, and class names in this project should follow the [PEP8 naming convention](https://peps.python.org/pep-0008/#function-and-variable-names), with main points listed as follows:  
+同时，需要特别指出的是，本项目的变量名称、方法名称和类名应当遵循 [PEP8 命名规范](https://peps.python.org/pep-0008/#function-and-variable-names)。我们在这里列出要点如下：  
 - Variable names, function names and class names should all have English semantics and must not use Chinese, Chinese pinyin or other language symbols. / 变量名称、方法名称和类名均应具备英文语义，不得使用中文、中文拼音或其他语言符号。
 - Variable and function names should be lowercase, with words separated by underscores as necessary to improve readability, such as `long_func_name`. / 变量名称、方法名称使用小写并在遇到长方法名时使用 `_` 分割英文单词，如 `long_func_name`。
 - For variable and functions, `mixedCase` is allowed only in contexts where that’s already the prevailing style (e.g. threading.py), to retain backwards compatibility. / 对于变量名称和方法名称，（`mixedCase`）仅允许在已经是主流风格的上下文中使用（例如 threading.py），以保留向后兼容性。
