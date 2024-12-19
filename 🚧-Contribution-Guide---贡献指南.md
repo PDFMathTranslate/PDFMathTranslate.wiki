@@ -33,7 +33,7 @@ For example:
 > **破坏性更改：** 无  
 
 Before creating a PR, please make sure that your forked repository has [enabled GitHub Actions](https://docs.stackhawk.com/getting-started/javaspringvulny-gh-actions/enable-gh-actions-workflows.html) and all tests have been passed on your edits.  
-在创建 PR 之前，请确保您的分叉仓库已启用 [GitHub Actions](https://docs.stackhawk.com/getting-started/javaspringvulny-gh-actions/enable-gh-actions-workflows.html) 且您的修改已通过所有测试。  
+在创建 PR 之前，请确保您的分叉仓库已 [启用 GitHub Actions](https://docs.stackhawk.com/getting-started/javaspringvulny-gh-actions/enable-gh-actions-workflows.html) 且您的修改已通过所有测试。  
 
 The title of the PR should comply with the Git message specification described in the next section.  
 PR 的标题应当符合下节所述的 Git 消息规范。
