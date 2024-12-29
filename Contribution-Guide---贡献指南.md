@@ -62,7 +62,7 @@
 - **backend.py**: 提供 HTTP API。
 - **cache.py**: 提供翻译缓存。
 - **converter.py**: 解析并翻译文档，并对翻译结果进行排版。
-- **doclayout**: 提供 `doclayout` 模型。
+- **doclayout.py**: 提供 `doclayout` 模型。
 - **gui.py**: 提供 GUI 界面。
 - **high_level.py**: 对文档进行预处理和后处理。
 - **pdf2zh.py**: 提供命令行工具。
