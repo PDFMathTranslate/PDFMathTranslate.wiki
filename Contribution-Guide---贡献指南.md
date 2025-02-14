@@ -72,3 +72,7 @@
 ## 联系我们
 
 如有任何问题，请通过 Issue 或 Telegram Group 提交反馈。感谢您的贡献！
+
+> [!TIP]
+>
+> [沉浸式翻译](https://immersivetranslate.com) 为本项目的活跃贡献者赞助月度 Pro 会员兑换码，详情请见：[CONTRIBUTOR_REWARD.md](https://github.com/funstory-ai/BabelDOC/blob/main/docs/CONTRIBUTOR_REWARD.md)
