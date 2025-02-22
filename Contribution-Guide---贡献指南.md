@@ -13,7 +13,7 @@
    git commit -m "<语义化提交信息>"
    ```
 5. 推送到您的仓库：`git push origin feature/<feature-name>`。
-6. 在 GitHub 上创建 PR，并填写详细说明。然后请求 [awwaawwa](https://github.com/awwaawwa) Review.
+6. 在 GitHub 上创建 PR，并填写详细说明。然后请求 [@awwaawwa](https://github.com/awwaawwa) Review.
 7. 确保通过所有自动化检查。
 
 > [!TIP]
