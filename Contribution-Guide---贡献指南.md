@@ -13,8 +13,13 @@
    git commit -m "<语义化提交信息>"
    ```
 5. 推送到您的仓库：`git push origin feature/<feature-name>`。
-6. 在 GitHub 上创建 PR，并填写详细说明。
+6. 在 GitHub 上创建 PR，并填写详细说明。然后请求 [awwaawwa](https://github.com/awwaawwa) Review.
 7. 确保通过所有自动化检查。
+
+> [!TIP]
+>
+> 您无需等到完全开发完成再创建PR，可以尽早创建，方便我们查看您的实现并提供建议。
+> 如果您对源代码或相关事宜有任何疑问，请联系维护者 aw@funstory.ai。
 
 ## 基本要求
 
