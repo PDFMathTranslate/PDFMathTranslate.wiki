@@ -21,6 +21,8 @@
 > 您无需等到完全开发完成再创建PR，可以尽早创建，方便我们查看您的实现并提供建议。
 >
 > 如果您对源代码或相关事宜有任何疑问，请联系维护者 aw@funstory.ai。
+>
+> 从 1.9.3 版本开始，资源文件与 [BabelDOC](https://github.com/funstory-ai/BabelDOC) 共享，相关资源下载代码放到了 BabelDOC 中。如果您想要添加新的资源文件，请联系 BabelDOC 维护者 aw@funstory.ai。
 
 ## 基本要求
 
