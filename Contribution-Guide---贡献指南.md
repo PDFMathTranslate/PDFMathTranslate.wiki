@@ -54,6 +54,13 @@
    - `README.md` 文件的排版请遵循 [中文文案排版指北](https://github.com/sparanoid/chinese-copywriting-guidelines)。
    - 确保英文和中文文档始终保持最新状态，其它语言文档为可选更新。
 
+> [!NOTE]
+>
+> 现有 PDF 翻译后端将逐渐弃用，之后本项目将主要负责解决 [BabelDOC](https://github.com/funstory-ai/BabelDOC) 自部署+更多翻译器支持。
+> 
+> 我们不接受针对现有 PDF 翻译后端的功能请求，如果您对 PDF 翻译有功能需求，请给 [BabelDOC](https://github.com/funstory-ai/BabelDOC) 发 issue。
+
+
 ## 添加翻译接口
 
 1. **代码实现**
