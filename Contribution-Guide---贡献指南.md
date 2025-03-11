@@ -56,6 +56,8 @@
 
 > [!NOTE]
 >
+> 当前正处于 pdf2zh 2.0 过渡期中：
+>
 > 现有 PDF 翻译后端将逐渐弃用，之后本项目将主要负责解决 [BabelDOC](https://github.com/funstory-ai/BabelDOC) 自部署+更多翻译器支持。详情参照 [pdf2zh 2.0 roadmap](https://github.com/Byaidu/PDFMathTranslate/issues/586)
 > 
 > 我们不接受针对现有 PDF 翻译后端的功能请求，如果您对 PDF 翻译有功能需求，请给 [BabelDOC](https://github.com/funstory-ai/BabelDOC) 发 issue。
