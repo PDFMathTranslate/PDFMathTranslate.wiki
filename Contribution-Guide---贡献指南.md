@@ -1,5 +1,11 @@
 # Contributing to the Project
 
+> [!CAUTION]
+>
+> 当前本项目维护者正在 https://github.com/awwaawwa/PDFMathTranslate/tree/v2-rc 开发 pdf2zh v2.0-rc。
+>
+> pdf2zh v1.x 已弃用并停止开发&维护。当前本项目不接受任何PR，也不会合并任何PR。请您耐心等待 pdf2zh v2.0-rc。
+
 感谢您对本项目的兴趣！在您开始贡献之前，请花一些时间阅读以下指南，确保您的贡献能够顺利被接受。
 
 ## 提交流程
